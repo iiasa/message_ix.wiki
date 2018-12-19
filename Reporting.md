@@ -37,7 +37,7 @@ Comment by @danielhuppmann: For any realistic use case even in a simple tutorial
 Also, re-using the reporting for multiple scenarios within a notebook is an unlikely use case. In such a case, a user should place the specifications in config file so that it can be used across notebooks.
 
 
-### Alternative suggestion for re-using reporting specs across scenarios:
+### Suggestion for using yaml as config as an extension of the current proposal
 
 `specs.yaml`
 ```
