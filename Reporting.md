@@ -1,4 +1,4 @@
-This page exists to collect use cases and architecture thoughts for the reporting infrastructure being developed in #142
+This page exists to collect use cases and architecture thoughts for the reporting infrastructure being developed in [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142)
 
 ## Use cases
 
