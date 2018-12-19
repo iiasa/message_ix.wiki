@@ -32,6 +32,11 @@ pp.process(scenario2)
 pp = Reporting().load(...)
 ```
 
+Comment by @danielhuppmann: For any realistic use case even in a simple tutorial like Westeros, this will be a very long command. Also, the "write down all configs at once and then run it" is less intuitive from a new-user perspective compared to a "one step after the other" (first let's do primary energy, then do capacity, etc.)
+
+Also, re-using the reporting for multiple scenarios within a notebook is an unlikely use case. In such a case, a user should place the specifications in config file so that it can be used across notebooks.
+
+
 ### Alternative suggestion for re-using reporting specs across scenarios:
 
 `specs.yaml`
