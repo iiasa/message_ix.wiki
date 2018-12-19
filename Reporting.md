@@ -22,7 +22,7 @@ pp.process(scenario2)
 pp = Reporting().load(...)
 ```
 
-Alternative suggestion for re-using reporting specs across scenarios:
+### Alternative suggestion for re-using reporting specs across scenarios:
 
 `specs.yaml`
 ```
