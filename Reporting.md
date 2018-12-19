@@ -35,6 +35,6 @@ pp = Reporting().load(...)
     - Primary Energy
 ```
 
-Call reporting specs on scenario: `Reporting(scenario, specs.yaml)`
+Call reporting specs on scenario: `Reporting(scenario, 'specs.yaml')`
 
 And/or add a function to the `message_ix.Scenario` class like `scenario.reporting('specs.yaml')`
