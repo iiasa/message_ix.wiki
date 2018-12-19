@@ -1,6 +1,7 @@
 This page exists to collect use cases and architecture thoughts for the reporting infrastructure being developed in [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142)
 
 ## Use cases
+- Behnam develops a sub-annual version of the Austria tutorial, and wants to plot the results coming out of the resulting model.
 
 ## Architecture
 
