@@ -19,5 +19,5 @@ pp.process(scenario1)
 pp.process(scenario2)
 
 // or
-pp = Reposting().load(...)
+pp = Reporting().load(...)
 ```
