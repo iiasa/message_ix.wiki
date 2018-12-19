@@ -2,6 +2,7 @@ This page exists to collect use cases and architecture thoughts for the reportin
 
 ## Use cases
 - Behnam develops a sub-annual version of the Austria tutorial, and wants to plot the results coming out of the resulting model.
+- Paul develops a MESSAGEix-Transport version of the main global model, and wants to report aggregate results across different vehicle types and transport technology groups.
 
 ## Architecture
 
