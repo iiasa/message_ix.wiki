@@ -21,3 +21,18 @@ pp.process(scenario2)
 // or
 pp = Reporting().load(...)
 ```
+
+Alternative suggestion for re-using reporting specs across scenarios:
+
+`specs.yaml`
+```
+- activity
+    - Primary Energy|Wind
+        - technology: wind_ppl
+- aggregate
+    - Primary Energy
+```
+
+Call reporting specs on scenario: `Reporting(scenario, specs.yaml)`
+
+
