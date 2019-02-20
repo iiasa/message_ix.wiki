@@ -7,6 +7,7 @@ These are sorted to the different components of the overall software stack.
 0. Provide equal support for any type of model that can be built on the ixmp.
    - i.e. not specific to GAMS.
 0. Support configurable/custom operations.
+0. Support the usage of **exogenous** data: data that is not produced or used by a model, but is needed to transform its outputs into reported quantities.
 0. Support renaming of quantities using multiple name mappings:
    a. …given programmatically.
    b. …loaded from file.
@@ -22,6 +23,8 @@ These are sorted to the different components of the overall software stack.
 0. Provide zero-config reporting, i.e. reporting that is automatically configured by introspection of the model structure. Including:
    - Calculate all outputs of commodities at all levels.
 0. Support configurable/custom reporting.
+   a. …defined programmatically.
+   b. …loaded from a configuration file.
 
 ### …for reporting in the MESSAGE global model
 0. Support output/reporting towards different templates, e.g.
@@ -32,7 +35,8 @@ These are sorted to the different components of the overall software stack.
 
 ### General
 
-0. Limit the number of required configuration files and complexity of their format(s).
+0. Limit the number of required configuration files.
+0. Balance the complexity/conciseness of configuration file format(s).
 0. Limit [code duplication](https://en.wikipedia.org/wiki/Duplicate_code#Costs_and_benefits)
    - Re-use functionality provided by `pyam` where appropriate.
 
