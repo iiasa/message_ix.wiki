@@ -4,7 +4,7 @@ This page describes requirements for reporting in the MESSAGEix ecosystem. It wa
 - A non-public Google doc and minutes (on IIASA/ENE SharePoint) of a meeting on 2019-01-29.
 
 ## Requirements
-These are sorted to the different components of in the software stack. Refer using section and number, e.g. "A1". The following words and phrases have specific meanings, as do others in **bold**:
+These are sorted to the different components of the software stack. Refer using section and number, e.g. "A1". The following words and phrases have specific meanings, as do others in **bold**:
 
 - **quantity**: a scalar or array (i.e. over one or more dimensions) variable.
   - May be either model (i.e. present in a model while it is solved) or non-model/**exogenous** (not present in a model or its solution, but required for reporting).
