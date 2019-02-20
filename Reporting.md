@@ -1,5 +1,44 @@
 This page exists to collect use cases and architecture thoughts for the reporting infrastructure being developed in [iiasa/message_ix#149](https://github.com/iiasa/message_ix/issue/149) and [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142). There is also a (non-public) Google Doc with further requirements and minutes of a meeting (on IIASA/ENE SharePoint).
 
+## Requirements
+These are sorted to the different components of the overall software stack.
+
+### …for the ix modeling platform
+0. Provide equal support for any type of model that can be built on the ixmp.
+   - i.e. not specific to GAMS.
+0. Support configurable/custom operations.
+0. Support renaming of quantities using multiple name mappings:
+   a. …given programmatically.
+   b. …loaded from file.
+0. Callable through `retixmp`.
+
+### …for MESSAGEix framework
+0. Provide equal support for any type of model that can be built in MESSAGEix, i.e. do not restrict based on specific features of any one model:
+   - e.g. Clara's "hospital" model, i.e. where the 'node' set does not map to countries or geographical regions.
+   - the Westeros and Austria tutorial models.
+   - Single-country models, e.g. South Africa, Israel, others built using Behnam's tools.
+   - Models with 'extra' features/detail added: MESSAGE-Access, MESSAGE-Transport.
+   - MESSAGE global models.
+0. Provide zero-config reporting, i.e. reporting that is automatically configured by introspection of the model structure. Including:
+   - Calculate all outputs of commodities at all levels.
+0. Support configurable/custom reporting.
+
+### …for reporting in the MESSAGE global model
+0. Support output/reporting towards different templates, e.g.
+   - CD-LINKS
+   - IAMC
+0. Improve performance or provide an architecture that allows for future optimization.
+   - Baseline: ~10 minutes on standard desktop hardware for the MESSAGE Global model. Longer for the basin-level model.
+
+### General
+
+0. Limit the number of required configuration files and complexity of their format(s).
+0. Limit [code duplication](https://en.wikipedia.org/wiki/Duplicate_code#Costs_and_benefits)
+   - Re-use functionality provided by `pyam` where appropriate.
+
+
+
+
 ## Use cases
 - Behnam develops a sub-annual version of the Austria tutorial, and wants to plot the results coming out of the resulting model.
 - Paul develops a MESSAGEix-Transport version of the main global model, and wants to report aggregate results across different vehicle types and transport technology groups.
