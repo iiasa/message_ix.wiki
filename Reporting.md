@@ -1,75 +1,84 @@
 This page exists to collect use cases and architecture thoughts for the reporting infrastructure being developed in [iiasa/message_ix#149](https://github.com/iiasa/message_ix/issue/149) and [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142). There is also a (non-public) Google Doc with further requirements and minutes of a meeting (on IIASA/ENE SharePoint).
 
 ## Requirements
-These are sorted to the different components of in the software stack.
+These are sorted to the different components of in the software stack. The following words and phrases have specific meanings, as do others in **bold**:
+
+- **quantity**: a scalar or array (i.e. over one or more dimensions) variable.
+  - May be either model (i.e. present in a model while it is solved) or non-model/**exogenous** (not present in a model or its solution, but required for reporting).
+  - Identified by a **name**.
+  - May have associated **units**.
+- **report**: a set of quantities.
+- **operation**: any manipulation of model or non-model data that takes some **inputs** (quantities, data, or parameters) and produces **outputs**.
+  - **calculation**: a mathematical operation that **computes** a quantity from its inputs.
 
 ### …for the ix modeling platform
-0. Provide equal support for any type of model that can be built on the ixmp.
-   - i.e. not specific to GAMS.
-0. Support the usage of **exogenous** data: data that is not produced or used by a model, but is needed to transform its outputs into reported quantities.
-0. Support basic operations:
-   a. Weighted sums using in- or out-of-model (exogenous) weights.
-   b. Disaggregation using in- or out-of-model shares.
-   c. Interpolation.
-0. Support operations using quantities at different levels of aggregation, e.g. for ![eq1], some reporting operations should be able to use Axy whilst others use Axyz simultaneously.
-0. Support configurable/custom operations.
-0. Duplicate or clone existing operations for multiple sets of input or output quantities.
-0. Support renaming of quantities using multiple name mappings:
-   a. …given programmatically.
-   b. …loaded from file.
-0. Compute only a subset of quantities from a larger/complete reporting set.
-   a. …for testing/development use-cases.
-   b. …for high-performance use-cases.
-   c. …using command-line arguments or other straightforward inputs to specify the subset.
-0. Handle units for quantities intelligently.
+1. Provide equal support for any type of model that can be built on the ixmp.
+   - i.e. not specific to GAMS models.
+1. Support use of exogenous data.
+1. Support basic operations:
+   1. Weighted sums using model or exogenous weights.
+   1. Disaggregation using model or exogenous shares.
+   1. Interpolation: linear, exponential, etc.
+1. Support operations using quantities at different levels of aggregation, e.g. for ![eq1], some operations should be able to use Axy whilst others use Axyz simultaneously.
+1. Support user-defined operations.
+1. Duplicate or clone existing operations for multiple other sets of inputs or outputs.
+1. Support renaming of quantities using multiple name mappings:
+   1. …given programmatically.
+   1. …loaded from file.
+1. Compute only a subset of quantities from a larger/complete reporting set.
+   1. …for testing/development use-cases.
+   1. …for high-performance use-cases.
+   1. …using command-line arguments or other straightforward inputs to specify the subset.
+1. Handle units for quantities intelligently.
    - Both quantities with provided units, and quantities with undefined units.
    - Derive units for operations such as division and multiplication.
-0. Provide automated description of how quantities are computed, as text (console output) or image.
-0. Callable through `retixmp`.
+1. Provide automated description of how quantities are computed, as text (console output) or image.
+1. Callable through `retixmp`.
 
 [eq1]: http://chart.apis.google.com/chart?cht=tx&chl=A_{xy}%20=%20\sum_{\forall%20z}{A_{xyz}}
 
 ### …for MESSAGEix framework
-0. Provide equal support for any type of model that can be built in MESSAGEix, i.e. do not restrict based on specific features of any one model:
+1. Provide equal support for any type of model that can be built in MESSAGEix, i.e. do not restrict based on specific features of any one model:
    - e.g. Clara's "hospital" model, i.e. where the 'node' set does not map to countries or geographical regions.
    - the Westeros and Austria tutorial models.
    - Single-country models, e.g. South Africa, Israel, others built using Behnam's tools.
    - Models with 'extra' features/detail added: MESSAGE-Access, MESSAGE-Transport.
    - MESSAGE global models.
-0. Provide zero-config reporting, i.e. reporting that is automatically configured by introspection of the model structure. Including:
+1. Provide zero-config reporting, i.e. reporting that is automatically configured by introspection of the model structure. Including:
    - Calculate all outputs of commodities at all levels.
-0. Support configurable/custom operations:
-   a. …on exogenous sub-sets of model sets.
-   b. …that exclude quantities from aggregation operations.
-   c. …that compute the same quantity in different ways.
-   d. Cumulative quantities with defined start and end periods.
-0. Support configurable/custom reports.
-   a. …defined programmatically.
-   b. …loaded from a configuration file.
-0. Perform (either automatically or per user input) operations related to model features including:
-   a. …sub-annual time steps.
-   b. …bi-directional commodity flows.
-   c. …user-defined relations. (Probably not automatic; user will need to define reporting.)
+1. Support configurable/custom operations:
+   1. …on exogenous sub-sets of model sets.
+   1. …that exclude quantities from aggregation operations.
+   1. …that compute the same quantity in different ways.
+   1. Cumulative quantities with defined start and end periods.
+1. Support configurable/custom reports.
+   1. …defined programmatically.
+   1. …loaded from a configuration file.
+1. Perform (either automatically or per user input) operations related to model features including:
+   1. …sub-annual time steps.
+   1. …bi-directional commodity flows.
+   1. …user-defined relations. (Probably not automatic; user will need to define reporting.)
 
 ### …for reporting in the MESSAGE global model
-0. Support output/reporting towards different templates, e.g.
-   - CD-LINKS
-   - IAMC
-0. Improve performance or provide an architecture that allows for future optimization.
+1. Support output/reporting towards different templates, e.g.
+   1. CD-LINKS
+   1. IAMC
+1. Improve performance or provide an architecture that allows for future optimization.
    - Baseline: ~10 minutes on standard desktop hardware for the MESSAGE Global model. Longer for the basin-level model.
-0. Perform operations related to model features including:
-   a. …trade between regions.
-0. Check consistency between the same quantities computed multiple ways.
+1. Perform operations related to model features including:
+   1. …trade between regions.
+1. Check consistency between the same quantities computed multiple ways.
 
 ### General
 
-0. Provide output as objects that can be:
-   a. …coerced into other formats.
-   b. …written to common file formats including CSV and Excel.
-0. Limit the number of required configuration files.
-0. Balance the complexity/conciseness of configuration file format(s).
-0. Limit [code duplication](https://en.wikipedia.org/wiki/Duplicate_code#Costs_and_benefits)
-   - Re-use functionality provided by `pyam` where appropriate.
+1. Provide output as objects that can be:
+   1. …coerced into other formats.
+   1. …written to common file formats including CSV and Excel.
+1. Limit the number of required configuration files.
+1. Balance the complexity/conciseness of configuration file format(s).
+1. Limit [code duplication](https://en.wikipedia.org/wiki/Duplicate_code#Costs_and_benefits) to make the code maintainable.
+   1. Re-use functionality provided by `pyam` where appropriate.
+   1. Use other packages where appropriate.
 
 ## Use cases
 - Behnam develops a sub-annual version of the Austria tutorial, and wants to plot the results coming out of the resulting model.
