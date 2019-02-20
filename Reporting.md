@@ -10,7 +10,7 @@ These are sorted to the different components of the software stack. Refer using 
   - May be either model (i.e. present in a model while it is solved) or non-model/**exogenous** (not present in a model or its solution, but required for reporting).
   - Identified by a **name**.
   - May have associated **units**.
-- **report**: a set of quantities.
+- **report**: a set of quantities that is ready for some other use, e.g. to be used in plotting or analysis scripts for a paper. 
 - **operation**: any manipulation of model or non-model data that takes some **inputs** (quantities, data, or parameters) and produces **outputs**.
   - **calculation**: a mathematical operation that **computes** a quantity from its inputs.
 
