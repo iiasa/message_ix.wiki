@@ -1,7 +1,7 @@
 This page describes requirements for reporting in the MESSAGEix ecosystem. It was prepared based on:
 - Issues, e.g. [iiasa/message_ix#149](https://github.com/iiasa/message_ix/issue/149)
 - PRs, e.g. [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142)
-- A non-public Google doc and minutes (on IIASA/ENE SharePoint) of a meeting on 2019-01-29.
+- A (private) Google doc and minutes (on IIASA/ENE SharePoint) of a meeting on 2019-01-29.
 
 ## Requirements
 These are sorted to the different components of the software stack. Refer using section and number, e.g. "A1". The following words and phrases have specific meanings, as do others in **bold**:
@@ -84,28 +84,25 @@ These are sorted to the different components of the software stack. Refer using 
    1. Use other packages where appropriate.
 
 ## Use cases
+
+Please add your own!
+
+**TODO** add references, in parentheses, to the requirements that cover the use-cases.
+
 - Behnam develops a sub-annual version of the Austria tutorial, and wants to plot the results coming out of the resulting model.
 - Paul develops a MESSAGEix-Transport version of the main global model, and wants to report aggregate results across different vehicle types and transport technology groups.
 - Oliver uses the MESSAGE-GLOBIOM global model; and wants to define simple rules such as "every technology that takes coal commodity input from the primary level **and** outputs the electricity commodity at the secondary level" and have calculations performed for such groups.
-
-**TODO** expand with more examples from the Google Doc.
-
-**TODO** reference, in parentheses, the requirements that cover the use-cases.
+- Alice wants to handle reporting differently for two models in the MESSAGEix framework:
+  - For Model X, she wants to use the zero-config/automatic MESSAGEix reporting, but then write her own custom operations to override a few of the calculations.
+  - For Model Y, based on the MESSAGE global model, she wants to use the global model's default reports, but write her own custom operations to make tailored calculations for new technologies she has added.
+- Matt wants to calculate two quantities in a MESSAGEix framework model: (1) cumulative installed capacity of different technologies, and (2) total capital costs. He supplies per-vintage capital costs, and generates a report that includes both quantities; the reporting features use his capital costs for (2).
+- Charlie is reporting F-gases from the global model, which has 1 species. He configures reporting so that shares read from a file are used to disaggregate this 1 species to 6 different ones.
+- Daniel wants to compare two methods (AR5 and AR6) of aggregating emissions of Kyoto gases. He can define operations that calculate these aggregates by each method and allow them to be compared from a single report.
+- Edgar finds a report in an IAMC-format text file with the variable "Investment costs|FF&I". He uses the reporting tools to access a flowchart (or text description) of how this quantity was computed.
 
 ## Earlier content (January 2019)
 
-### Architecture
-
-**PNK**: At least three different ways of configuring reporting calculations have been suggested:
-- Programmatic, as shown by DH at the 2018-12-19 development meeting & below.
-- File-based, using YAML or other syntax, as below (as suggested by MG 2018-12-19).
-- Introspective, by examining the sets and relations in the model/scenario definition (see e.g. Oliver's use case, above).
-
-In the long run, these should be mix-and-match, e.g.
-- Load a default YAML file, then programmatically add a few more calculations.
-- Introspect many calculations, but then load some additional/replacement calculations defined in a file.
-
-### API usage proposals
+### API usage example
 
 ```
 pp = Reporting()
