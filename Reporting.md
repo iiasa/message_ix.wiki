@@ -1,9 +1,26 @@
-This page describes requirements for reporting in the MESSAGEix ecosystem. It was prepared based on:
-- Issues, e.g. [iiasa/message_ix#149](https://github.com/iiasa/message_ix/issue/149)
-- PRs, e.g. [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142)
-- A (private) Google doc and minutes (on IIASA/ENE SharePoint) of a meeting on 2019-01-29.
+This page describes a 2019 update of reporting features in the MESSAGEix ecosystem. The main issue tracking this work is [#149](https://github.com/iiasa/message_ix/issues/149).
+
+## Plan/strategy
+The reporting update will take place in two phases.
+
+### Phase 1
+Main PR: [#142](https://github.com/iiasa/message_ix/pull/142) targeted for message_ix **1.2** / ixmp **0.2** (2019-04-01)
+
+This phase will set the initial user API for reporting, using the use-case of the Westeros tutorials, and be released in time for classroom use in April 2019. Feedback from students will be used to inform changes to the API.
+
+### Phase 2
+Main PR pending targeted for message_ix **1.3** or **2.0** / ixmp **0.3** or **1.0** (date to be determined)
+
+This phase will use [dask](https://dask.org) to set up an _internal_ architecture based on evaluating nodes on a graph, [as described here](https://github.com/iiasa/message_ix/issues/149#issuecomment-455180655). The operations (nodes) will rely on pyam as far as possible. The user API should be identical to that in Phase 1, i.e. the implementation details should be invisible to the (average) user, although advanced users may access features to do customized reporting.
+
+Changes in API versus Phase 1 will be addressed with a deprecation-and-removal cycle.
 
 ## Requirements
+These were prepared 20 February 2019 based on:
+- issues, e.g. [iiasa/message_ix#149](https://github.com/iiasa/message_ix/issue/149)
+- PRs, e.g. [iiasa/message_ix#142](https://github.com/iiasa/message_ix/pull/142)
+- a (private) Google doc and minutes (on IIASA/ENE SharePoint) of a meeting on 2019-01-29.
+
 These are sorted to the different components of the software stack. Refer using section and number, e.g. "A1". The following words and phrases have specific meanings, as do others in **bold**:
 
 - **quantity**: a scalar or array (i.e. over one or more dimensions) variable.
@@ -101,6 +118,7 @@ Please add your own!
 - Edgar finds a report in an IAMC-format text file with the variable "Investment costs|FF&I". He uses the reporting tools to access a flowchart (or text description) of how this quantity was computed.
 
 ## Earlier content (January 2019)
+**NB. this is superseded by the actual API as implemented in [#142](https://github.com/iiasa/message_ix/pull/142).**
 
 ### API usage example
 
