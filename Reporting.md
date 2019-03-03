@@ -9,7 +9,8 @@ Main PR: [#142](https://github.com/iiasa/message_ix/pull/142) targeted for messa
 This phase will set the initial user API for reporting, using the use-case of the Westeros tutorials, and be released in time for classroom use in April 2019. Feedback from students will be used to inform changes to the API.
 
 ### Phase 2
-Main PR pending targeted for message_ix **1.3** or **2.0** / ixmp **0.3** or **1.0** (date to be determined)
+Main PRs: [ixmp#126](https://github.com/iiasa/ixmp/pull/126) / [message_ix#176](https://github.com/iiasa/message_ix/pull/176) / (need one for MESSAGE global model)
+targeted for message_ix **1.3** or **2.0** / ixmp **0.3** or **1.0** (date TBD)
 
 This phase will use [dask](https://dask.org) to set up an _internal_ architecture based on evaluating nodes on a graph, [as described here](https://github.com/iiasa/message_ix/issues/149#issuecomment-455180655). The operations (nodes) will rely on pyam as far as possible. The user API should be identical to that in Phase 1, i.e. the implementation details should be invisible to the (average) user, although advanced users may access features to do customized reporting.
 
