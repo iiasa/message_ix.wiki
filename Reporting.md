@@ -1,16 +1,16 @@
 This page describes a 2019 update of reporting features in the MESSAGEix ecosystem. The main issue tracking this work is [#149](https://github.com/iiasa/message_ix/issues/149).
 
 ## Plan/strategy
-The reporting update will take place in two phases.
+The reporting update was planned to take place in two phases. It was later decided to skip phase 1.
 
-### Phase 1
+### ~Phase 1~ (cancelled)
 Main PR: [#142](https://github.com/iiasa/message_ix/pull/142) targeted for message_ix **1.2** / ixmp **0.2** (2019-04-01)
 
 This phase will set the initial user API for reporting, using the use-case of the Westeros tutorials, and be released in time for classroom use in April 2019. Feedback from students will be used to inform changes to the API.
 
 ### Phase 2
-Main PRs: [ixmp#144](https://github.com/iiasa/ixmp/pull/144) / [message_ix#176](https://github.com/iiasa/message_ix/pull/176) / [message_data#41](https://github.com/iiasa/message_data/pull/41)
-targeted for message_ix **1.3** or **2.0** / ixmp **0.3** or **1.0** (date TBD)
+Main PRs: [ixmp#144](https://github.com/iiasa/ixmp/pull/144) / [message_ix#206](https://github.com/iiasa/message_ix/pull/206) / [message_data#41](https://github.com/iiasa/message_data/pull/41)
+targeted for message_ix **1.2** / ixmp **0.2** (June 2019)
 
 This phase will use [dask](https://dask.org) to set up an _internal_ architecture based on evaluating nodes on a graph, [as described here](https://github.com/iiasa/message_ix/issues/149#issuecomment-455180655). The operations (nodes) will rely on pyam as far as possible. The user API should be identical to that in Phase 1, i.e. the implementation details should be invisible to the (average) user, although advanced users may access features to do customized reporting.
 
