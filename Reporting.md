@@ -1,4 +1,8 @@
-This page describes a 2019 update of reporting features in the MESSAGEix ecosystem. The main issue tracking this work is [#149](https://github.com/iiasa/message_ix/issues/149).
+This page describes a 2019 update of reporting features in the MESSAGEix ecosystem. The main issue tracking this work was [#149](https://github.com/iiasa/message_ix/issues/149).
+
+- Phase 2 was released with ixmp 0.2/message_ix 1.2 in June 2019.
+- Work continues on [message_data#41](https://github.com/iiasa/message_data/pull/41) to use these features to provide complete reporting of the MESSAGEix-GLOBIOM global model.
+- Any enhancements required to ixmp or message_ix should be addressed by opening new issues or PRs, targeted for the next release. See the ‘reporting’ label for [ixmp](https://github.com/iiasa/ixmp/labels/reporting) and for [message_ix](https://github.com/iiasa/message_ix/labels/reporting).
 
 ## Plan/strategy
 The reporting update was planned to take place in two phases. It was later decided to skip phase 1.
@@ -9,12 +13,12 @@ Main PR: [#142](https://github.com/iiasa/message_ix/pull/142) targeted for messa
 This phase will set the initial user API for reporting, using the use-case of the Westeros tutorials, and be released in time for classroom use in April 2019. Feedback from students will be used to inform changes to the API.
 
 ### Phase 2
-Main PRs: [ixmp#144](https://github.com/iiasa/ixmp/pull/144) / [message_ix#206](https://github.com/iiasa/message_ix/pull/206) / [message_data#41](https://github.com/iiasa/message_data/pull/41)
+Main PRs: [ixmp#150](https://github.com/iiasa/ixmp/pull/150) (superseding #144, #126) / [message_ix#206](https://github.com/iiasa/message_ix/pull/206) (supserseding #176) / [message_data#41](https://github.com/iiasa/message_data/pull/41)
 targeted for message_ix **1.2** / ixmp **0.2** (June 2019)
 
-This phase will use [dask](https://dask.org) to set up an _internal_ architecture based on evaluating nodes on a graph, [as described here](https://github.com/iiasa/message_ix/issues/149#issuecomment-455180655). The operations (nodes) will rely on pyam as far as possible. The user API should be identical to that in Phase 1, i.e. the implementation details should be invisible to the (average) user, although advanced users may access features to do customized reporting.
+This phase will used [dask](https://dask.org) to set up an _internal_ architecture based on evaluating nodes on a graph, [as described here](https://github.com/iiasa/message_ix/issues/149#issuecomment-455180655). The operations (nodes) will rely on pyam as far as possible. The user API should be identical to that in Phase 1, i.e. the implementation details should be invisible to the (average) user, although advanced users may access features to do customized reporting.
 
-Changes in API versus Phase 1 will be addressed with a deprecation-and-removal cycle.
+~Changes in API versus Phase 1 will be addressed with a deprecation-and-removal cycle.~
 
 ## Requirements
 These were prepared 20 February 2019 based on:
