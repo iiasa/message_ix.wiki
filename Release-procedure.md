@@ -63,12 +63,12 @@
     - Copy the Markdown section from `RELEASE_NOTES.md` into the release description box.
 13. Update on conda-forge.
     A PR should automatically be opened by the bot after the Github release.
-    a. Confirm that any new dependencies are added there, and that the tests pass.
-    b. Merge the PR.
-13. Update the version pointers on Read The Docs:
+    1. Confirm that any new dependencies are added there, and that the tests pass.
+    2. Merge the PR.
+14. Update the version pointers on Read The Docs:
     - `stable` should point to the release you have just made.
     - `latest` should point to `master`.
-14. Announce it on our mailing list/Google group.
+15. Announce it on our mailing list/Google group.
     - Again, just copy the now rendered HTML from the Github release directly in the email.
 
 ## After the release
