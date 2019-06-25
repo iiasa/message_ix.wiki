@@ -5,7 +5,7 @@
 - The person (or persons) processing the release need the following authorizations:
   - Maintainer or Owner on both Github repositories.
   - Maintainer on the conda-forge/ixmp-feedstock and conda-forge/message-ix-feedstock repositories.
-  - Accounts on both test.pypi.org and test.pypi.org.
+  - Accounts on both test.pypi.org and pypi.org.
 
 # Steps
 
