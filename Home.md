@@ -1,6 +1,19 @@
 Welcome to the MESSAGEix wiki!
 
-- See [Contributing](https://message.iiasa.ac.at/en/latest/contributing.html) in the documentation itself for instructions on how to create PRs, development tips, code style, etc.
+This also contains information relevant to the [ixmp_source](https://github.com/iiasa/ixmp_source), [ixmp](https://github.com/iiasa/ixmp), [message_data](https://github.com/iiasa/message_data), and [message_doc](https://github.com/iiasa/message_doc) repositories; to keep information organized, the wikis on those repositories are disabled.
+
+## Roadmap
+Below are a variety of more enhancements or changes that have been proposed for the MESSAGEix ecosystem. Some of these are also discussed in existing [message_ix](https://github.com/iiasa/message_ix/issues), [ixmp](https://github.com/iiasa/ixmp/issues), and/or [ixmp_source](https://github.com/iiasa/ixmp_source/issues) issues.
+
+- Develop and publish a release schedule/strategy (all).
+- Add a `time` index to the `relation_activity` parameter (message_ix).
+- ‘Decouple’ message_ix from ixmp_source:
+  - Move MESSAGE-related code (such as the code that sets `map_tec_time`) from ixmp_source to message_ix (all).
+  - See [ixmp#182](https://github.com/iiasa/ixmp/pull/182).
+- Use Travis for Windows continuous integration testing. Currently we use AppVeyor. There have been periodic attempts to do this, e.g. [ixmp#184](https://github.com/iiasa/ixmp/pull/184)—however, we will wait until it seems easier than maintaining AppVeyor.
 
 ## Current activities
 - [[Reporting]] requirements, use-cases, and update plan.
+
+## See also
+- [Contributing](https://message.iiasa.ac.at/en/latest/contributing.html) in the documentation itself for instructions on how to create PRs, development tips, code style, etc.
