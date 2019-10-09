@@ -17,4 +17,4 @@ Below are a variety of more enhancements or changes that have been proposed for 
 
 ## See also
 - [Contributing](https://message.iiasa.ac.at/en/latest/contributing.html) in the documentation itself for instructions on how to create PRs, development tips, code style, etc.
-- [message_data wiki](https://github.com/iiasa/message_data/wiki), for private content.
+- [Energy Program internal wiki](https://github.com/iiasa/ene/wiki).
