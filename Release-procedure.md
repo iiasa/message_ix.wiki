@@ -22,11 +22,18 @@
 2. Make the following updates:
    1. Deprecate any portion of the API that was marked for deprecaton in the last release.
       You can find them by searching the code base for "deprecate".
-   2. Update `RELEASE_NOTES.md`:
+   2. `RELEASE_NOTES.md`:
       - Rename the section `# Next Release` to e.g. `# v<version>`.
       - Optionally, add a short text description summarizing the release.
         If you do this, also add a sub-header `## All changes` above the list of individual PRs.
-   3. (ixmp only) Update `rixmp/DESCRIPTION`, setting the `Version: ` line.
+   3. `tutorials/README.rst` (both packages):
+      - Adjust the links to the tutorials, replacing all instances of `/blob/master/` with `blob/v<version>/`.
+   4. `rixmp/DESCRIPTION` (ixmp only):
+      - Set the `Version: ` line.
+   5. `message_ix/model/version.gms` (message_ix only):
+      - Set the VERSION_MAJOR, VERSION_MINOR, and VERSION_PATH variables.
+        (These are read by `setup.py` to determine the version.
+        ixmp instead uses Versioneer to set the version based on the git tag).
 3. Create a pull request to merge the RC branch into `'master'`.
    1. Wait for tests and checks to pass.
    2. On https://readthedocs.com, enable the build of the RC branch and ensure the docs are built correctly.
