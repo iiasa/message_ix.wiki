@@ -26,7 +26,7 @@
       - Rename the section `# Next Release` to e.g. `# v<version>`.
       - Optionally, add a short text description summarizing the release.
         If you do this, also add a sub-header `## All changes` above the list of individual PRs.
-   3. `tutorials/README.rst` (both packages):
+   3. `tutorial/README.rst` (both packages):
       - Adjust the links to the tutorials, replacing all instances of `/blob/master/` with `blob/v<version>/`.
    4. `rixmp/DESCRIPTION` (ixmp only):
       - Set the `Version: ` line.
