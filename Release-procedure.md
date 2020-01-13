@@ -37,7 +37,7 @@
    ```
    rm -rf build dist
    python3 setup.py bdist_wheel --universal
-   twine upload -r testpypi dist/*
+   twine upload --repository-url https://test.pypi.org/legacy/ dist/*
    ```
    This should complete without any errors.
    If it does not: fix any issues, create new commit(s), retag (`git tag -d v<version>` then `git tag <version>`), and try again.
