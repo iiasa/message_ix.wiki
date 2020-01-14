@@ -67,7 +67,7 @@
     ```
 12. Make a new release on Github
     - Make sure that you choose the same tag name as was used earlier.
-    - Copy the Markdown section from `RELEASE_NOTES.md` into the release description box.
+    - Copy the text from `RELEASE_NOTES` into the release description box, and/or link to the section in the “What's New” page of the documentation corresponding to the new release.
 13. Update on conda-forge.
     A PR should automatically be opened by the bot after the Github release.
     1. Confirm that any new dependencies are added there, and that the tests pass.
