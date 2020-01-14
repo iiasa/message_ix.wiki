@@ -72,18 +72,18 @@
    python3 setup.py bdist_wheel --universal
    twine upload dist/*
    ```
-8. Make a new release on GitHub.
-    - Make sure that you choose the same tag name as was used earlier.
+8. Create a new release on GitHub.
+    - Choose the existing tag `v<version>` created/pushed earlier; do *not* create a new one.
     - Add a link to the section in the “What's New” page of the documentation corresponding to the new release.
+    - If a new major version: also create a new maintenance branch named `<major>.x`, e.g. `2.x`, starting from the tagged commit.
 9. Update on conda-forge.
    A PR should automatically be opened by a bot after the GitHub release (sometimes this takes up to 30 minutes).
    1. Confirm that any new dependencies are added there, that the tests pass, and complete any other checklist items.
    2. Merge the PR.
    3. Check that the new package version appears on conda-forge.
-10. Update the version pointers on Read The Docs:
-    - `stable` should point to the release you have just made.
-    - `latest` should point to `master`.
-11. Announce it on our mailing list/Google group. Copy the text from the What's New page of the built documentation.
+10. On Read The Docs, update the version pointer for `stable` to point to the latest maintenance branch (e.g. `2.x`) if you created a new one in step 8.
+    (RTD's `latest` should always point to the `master` branch.)
+11. Announce the release(s) on our mailing list/Google group. Copy the text from the What's New page of the built documentation.
 
 ## After the release
 
@@ -91,6 +91,3 @@
    1. `RELEASE_NOTES.rst`: Add new section `Next Release` above the section just released.
    2. `tutorial/README.rst` (both packages): Replace all instances of `/blob/v<version>/` with `blob/master/`.
    3. `rixmp/DESCRIPTION` (ixmp only): Append `.9000` to the `Version: ` line, e.g. `2.0.0.9000`, which indicates a development version.
-2. If the release was a major version (2.0.0, 3.0.0), create a new maintenance branch named `<major>.x`, e.g. `2.x` on GitHub using the tagged release commit.
-
-   This branch is used to prepare minor and bugfix releases.
