@@ -76,9 +76,10 @@
     - Make sure that you choose the same tag name as was used earlier.
     - Add a link to the section in the “What's New” page of the documentation corresponding to the new release.
 9. Update on conda-forge.
-   A PR should automatically be opened by the bot after the GitHub release.
-   1. Confirm that any new dependencies are added there, and that the tests pass.
+   A PR should automatically be opened by a bot after the GitHub release (sometimes this takes up to 30 minutes).
+   1. Confirm that any new dependencies are added there, that the tests pass, and complete any other checklist items.
    2. Merge the PR.
+   3. Check that the new package version appears on conda-forge.
 10. Update the version pointers on Read The Docs:
     - `stable` should point to the release you have just made.
     - `latest` should point to `master`.
