@@ -87,7 +87,7 @@
 
 ## After the release
 
-1. Update the following files:
+1. Update the following files. Make a single commit directly to `master` with the message “Reset to development state”.
    1. `RELEASE_NOTES.rst`: Add new section `Next Release` above the section just released.
    2. `tutorial/README.rst` (both packages): Replace all instances of `/blob/v<version>/` with `blob/master/`.
    3. `rixmp/DESCRIPTION` (ixmp only): Append `.9000` to the `Version: ` line, e.g. `2.0.0.9000`, which indicates a development version.
