@@ -66,23 +66,23 @@
    git tag v<version>
    git push <upstream> --tags
    ```
-7. Publish on PyPI:
+7. On [Read The Docs](https://readthedocs.com), set the privacy level for the docs built from the new `v<version>` tag to “Public.”
+8. Publish on PyPI:
    ```
    rm -rf build dist
    python3 setup.py bdist_wheel --universal
    twine upload dist/*
    ```
-8. Create a new release on GitHub.
+9. Create a new release on GitHub.
     - Choose the existing tag `v<version>` created/pushed earlier; do *not* create a new one.
     - Add a link to the section in the “What's New” page of the documentation corresponding to the new release.
     - If a new major version: also create a new maintenance branch named `<major>.x`, e.g. `2.x`, starting from the tagged commit.
-9. Update on conda-forge.
-   A PR should automatically be opened by a bot after the GitHub release (sometimes this takes up to 30 minutes).
-   1. Confirm that any new dependencies are added there, that the tests pass, and complete any other checklist items.
-   2. Merge the PR.
-   3. Check that the new package version appears on conda-forge.
-10. On Read The Docs, update the version pointer for `stable` to point to the latest maintenance branch (e.g. `2.x`) if you created a new one in step 8.
-    (RTD's `latest` should always point to the `master` branch.)
+10. Update on conda-forge.
+    A PR should automatically be opened by a bot after the GitHub release (sometimes this takes up to 30 minutes).
+    1. Confirm that any new dependencies are added there, that the tests pass, and complete any other checklist items.
+       If not, push new commits to the bot's branch.
+    2. Merge the PR.
+    3. Check that the new package version appears on conda-forge.
 11. Announce the release(s) on our mailing list/Google group. Copy the text from the What's New page of the built documentation.
 
 ## After the release
