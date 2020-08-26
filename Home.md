@@ -7,13 +7,15 @@ Below are a variety of more enhancements or changes that have been proposed for 
 
 - Develop and publish a release schedule/strategy (all).
 - Add a `time` index to the `relation_activity` parameter (message_ix).
-- ‘Decouple’ message_ix from ixmp_source:
-  - Move MESSAGE-related code (such as the code that sets `map_tec_time`) from ixmp_source to message_ix (all).
-  - See [ixmp#182](https://github.com/iiasa/ixmp/pull/182).
-- Use Travis for Windows continuous integration testing. Currently we use AppVeyor. There have been periodic attempts to do this, e.g. [ixmp#184](https://github.com/iiasa/ixmp/pull/184)—however, we will wait until it seems easier than maintaining AppVeyor.
 
-## Current activities
+### Completed
+
 - [[Reporting]] requirements, use-cases, and update plan.
+- ~‘Decouple’ message_ix from ixmp_source:~ See [message_ix#254](https://github.com/iiasa/message_ix/issues/254).
+  - ~Move MESSAGE-related code (such as the code that sets `map_tec_time`) from ixmp_source to message_ix (all).~
+  - ~See [ixmp#182](https://github.com/iiasa/ixmp/pull/182).~
+- ~Use Travis for Windows continuous integration testing. Currently we use AppVeyor. There have been periodic attempts to do this, e.g. [ixmp#184](https://github.com/iiasa/ixmp/pull/184)—however, we will wait until it seems easier than maintaining AppVeyor.~ Switched to using GitHub Actions for all platforms.
+
 
 ## See also
 - [Contributing](https://message.iiasa.ac.at/en/latest/contributing.html) in the documentation itself for instructions on how to create PRs, development tips, code style, etc.
