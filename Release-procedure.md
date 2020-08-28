@@ -81,6 +81,7 @@ A deprecation always involves *two* versions: (1) the version in which the item 
    ```
    rm -rf build dist
    python3 setup.py bdist_wheel sdist
+   twine check dist/*
    twine upload dist/*
    ```
 9. Create a new release on GitHub.
