@@ -20,6 +20,8 @@
 
 ## Before releasing
 
+**Update these instructions.** Keep them current with actual practice.
+
 **Handle deprecations.** You can find these by searching the code base for "deprecat".
 
 A deprecation always involves *two* versions: (1) the version in which the item "is [marked as] deprecated", and (2) the version in which the item is removed. These must always be separated by at least one major version. For instance, an item marked as deprecated in v2.1 can be removed as of v3.0; an item marked as deprecated in v3.0 can be removed in v4.0, or later, e.g. in v5.0.
@@ -33,13 +35,15 @@ A deprecation always involves *two* versions: (1) the version in which the item 
 
 1. Make a release candidate (RC) branch named e.g. `'release-<version>'`.
 2. Update the following files:
-   1. `RELEASE_NOTES.rst`:
+   1. `setup.cfg` (message_ix only): Each version of message_ix depends on the corresponding version of ixmp.
+      For instance, message_ix 3.1 depends on ixmp 3.1; not ixmp 3.0.
+   2. `RELEASE_NOTES.rst`:
       - Rename the section `Next Release` to `v<version> (YYYY-MM-DD)`.
       - Add a short text description summarizing the release.
       - Optionally, add a section `Migration notes` explaining to users how to adjust to changes in the release.
-   2. `tutorial/README.rst`:
+   3. `tutorial/README.rst`:
       - Adjust the links to the tutorials, replacing all instances of `/blob/master/` with `blob/v<version>/`.
-   3. `rixmp/DESCRIPTION` or `rmessageix/DESCRIPTION`:
+   4. `rixmp/DESCRIPTION` or `rmessageix/DESCRIPTION`:
       - Set the `Version: ` line.
 3. Create a pull request to merge the RC branch into `'master'`.
    1. Ensure all continuous integration checks pass.
