@@ -37,9 +37,9 @@ A deprecation always involves *two* versions: (1) the version in which the item 
       - Rename the section `Next Release` to `v<version> (YYYY-MM-DD)`.
       - Add a short text description summarizing the release.
       - Optionally, add a section `Migration notes` explaining to users how to adjust to changes in the release.
-   2. `tutorial/README.rst` (message_ix only):
+   2. `tutorial/README.rst`:
       - Adjust the links to the tutorials, replacing all instances of `/blob/master/` with `blob/v<version>/`.
-   3. `rixmp/DESCRIPTION` (ixmp only):
+   3. `rixmp/DESCRIPTION` or `rmessageix/DESCRIPTION`:
       - Set the `Version: ` line.
 3. Create a pull request to merge the RC branch into `'master'`.
    1. Ensure all continuous integration checks pass.
