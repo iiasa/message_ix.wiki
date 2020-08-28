@@ -93,5 +93,5 @@ A deprecation always involves *two* versions: (1) the version in which the item 
 
 **Update the following files.** Make a single commit directly to `master` with a message like “Reset to development state”. The following changes essentially reverse the changes under step (2) in the release procedure, above.
 - `RELEASE_NOTES.rst`: Add new section `Next Release` and subsection `All changes` above the section for the release.
-- `tutorial/README.rst` (message_ix): Replace all instances of `/blob/v<version>/` with `blob/master/`.
-- `rixmp/DESCRIPTION` (ixmp only): Append `.9000` to the `Version: ` line, e.g. `2.0.0.9000`, which indicates a development version following v2.0.0.
+- `tutorial/README.rst`: Replace all instances of `/blob/v<version>/` with `blob/master/`.
+- `rixmp/DESCRIPTION` or `rmessageix/DESCRIPTION`: Append `.9000` to the `Version: ` line, e.g. `2.0.0.9000`, which indicates a development version following v2.0.0.
