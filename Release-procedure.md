@@ -66,7 +66,7 @@ A deprecation always involves *two* versions: (1) the version in which the item 
       ```
       View and download the package from TestPyPI to ensure the README and contents are complete and free of errors.
    4. Delete the test tag: `git tag --delete v<version>`
-5. On Github, merge the RC PR into `master`.
+5. On Github, merge the RC PR using the ‘rebase’ approach.
 6. On your local machine, pull the now-updated `master`, tag and push:
    ```
    git checkout master
