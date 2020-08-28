@@ -41,6 +41,8 @@ A deprecation always involves *two* versions: (1) the version in which the item 
       - Rename the section `Next Release` to `v<version> (YYYY-MM-DD)`.
       - Add a short text description summarizing the release.
       - Optionally, add a section `Migration notes` explaining to users how to adjust to changes in the release.
+   2. `README`:
+      - Adjust the documentation badge to link to `stable` instead of `master` version.
    3. `tutorial/README.rst`:
       - Adjust the links to the tutorials, replacing all instances of `/blob/master/` with `blob/v<version>/`.
    4. `rixmp/DESCRIPTION` or `rmessageix/DESCRIPTION`:
@@ -97,5 +99,6 @@ A deprecation always involves *two* versions: (1) the version in which the item 
 
 **Update the following files.** Make a single commit directly to `master` with a message like “Reset to development state”. The following changes essentially reverse the changes under step (2) in the release procedure, above.
 - `RELEASE_NOTES.rst`: Add new section `Next Release` and subsection `All changes` above the section for the release.
+- `README`: Adjust the docs badge to link to `master` instead of `stable`.
 - `tutorial/README.rst`: Replace all instances of `/blob/v<version>/` with `blob/master/`.
 - `rixmp/DESCRIPTION` or `rmessageix/DESCRIPTION`: Append `.9000` to the `Version: ` line, e.g. `2.0.0.9000`, which indicates a development version following v2.0.0.
