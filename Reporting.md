@@ -1,8 +1,12 @@
-This page describes a 2019 update of reporting features in the MESSAGEix ecosystem. The main issue tracking this work was [#149](https://github.com/iiasa/message_ix/issues/149).
+This page describes a 2019 update of reporting features in the MESSAGEix ecosystem.
+Any enhancements required to ixmp or message_ix should be addressed by opening new issues or PRs.
 
+See also:
+- ‘reporting’ label for [ixmp](https://github.com/iiasa/ixmp/labels/reporting) and for [message_ix](https://github.com/iiasa/message_ix/labels/reporting) —for issues and enhancements.
+- [‘Reporting’ project under the IIASA org](https://github.com/orgs/iiasa/projects/3) —completed.
+- [message_ix#149](https://github.com/iiasa/message_ix/issues/149) —main issue for tracking this work.
 - Phase 2 was released with ixmp 0.2/message_ix 1.2 in June 2019.
-- Work continues on [message_data#41](https://github.com/iiasa/message_data/pull/41) to use these features to provide complete reporting of the MESSAGEix-GLOBIOM global model.
-- Any enhancements required to ixmp or message_ix should be addressed by opening new issues or PRs, targeted for the next release. See the ‘reporting’ label for [ixmp](https://github.com/iiasa/ixmp/labels/reporting) and for [message_ix](https://github.com/iiasa/message_ix/labels/reporting).
+- [message_data#41](https://github.com/iiasa/message_data/pull/41) —using these features to provide complete reporting of the MESSAGEix-GLOBIOM global model.
 
 ## Plan/strategy
 The reporting update was planned to take place in two phases. It was later decided to skip phase 1.
