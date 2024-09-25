@@ -1,3 +1,8 @@
+> [!CAUTION]
+> This Wiki was archived on September 25, 2024. Before that, this page was last updated on February 17, 2021. 
+> 
+> The documentation on 'Reporting' in the MESSAGEix framework can now be found at https://docs.messageix.org/en/latest/reporting.html. We also offer tutorials on how to use our 'Reporting', see point `3` in [this list](https://docs.messageix.org/en/latest/tutorials.html#westeros-electrified).
+
 This page describes a 2019 update of reporting features in the MESSAGEix ecosystem.
 Any enhancements required to ixmp or message_ix should be addressed by opening new issues or PRs.
 
