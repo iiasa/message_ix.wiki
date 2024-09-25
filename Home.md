@@ -1,3 +1,10 @@
+> [!CAUTION]
+> This Wiki was archived on September 25, 2024. Before that, this page was last updated on August 26, 2020. 
+> 
+> The documentation for MESSAGEix can now be found at https://docs.messageix.org. Documentation for other projects is linked in their corresponding GitHub repositories and may be cross-linked from the MESSAGEix documentation.
+> 
+> For IIASA-internal users, additional information may be recorded in the [ECE Wiki](https://wiki.ece.iiasa.ac.at/wiki/index.php/Main_Page).
+
 Welcome to the MESSAGEix wiki!
 
 This also contains information relevant to the public [ixmp_source](https://github.com/iiasa/ixmp_source), [ixmp](https://github.com/iiasa/ixmp), and [message_doc](https://github.com/iiasa/message_doc) repositories; to keep information organized, the wikis on those repositories are disabled.
